@@ -20,7 +20,7 @@ span{
 
 <H1>SWATI BAGALI 4NI24CS228 </H1>
 <form id="registrationform">
-<label>NAME:</label>
+<label for="name">NAME:</label><!--for="id name"-->
 &nbsp;<input id="name" TYPE="TEXT" placeholder="ENTER
 NAME"><BR>
 <span id="usernameError" class="error"></span> <BR>
@@ -67,7 +67,7 @@ BLOCKCHAIN<input TYPE="checkbox" >&nbsp;
 <optION>CSE</option>
 <optION>ISE</option>
 <optION>ECE</option>
-<optION>EEE</option>
+<optION >EEE</option>
 <optION>MECH</option>
 <optION>CIVIL</option><BR>
 </select><br>&nbsp;
@@ -78,14 +78,14 @@ BLOCKCHAIN<input TYPE="checkbox" >&nbsp;
 <button TYPE="submit">SUBMIT</button>&nbsp;
 <button TYPE="RESET">RESET</button>
 </form>
-
+<div id="result" style="color: azure;">hello</div>
 
 
 <script>
-document.getElementById("registrationform").addEventListener("submit",function(event){
+document.getElementById("registrationform").addEventListener("submit",(event)=>{
 event.preventDefault();
 
-        let username=document.getElementById("name").value.trim();
+        let username=document.getElementById("name").value.trim();<!--trim() removes whitespace from both sides of a string-->
         let email=document.getElementById("email").value.trim();
         let phone=document.getElementById("phone").value.trim();
         let password=document.getElementById("password").value;
@@ -129,12 +129,16 @@ event.preventDefault();
         cpasswordError.textContent="password do not match";
         isvalid=false;
         }
-        }
-    )
-    
-if(isvalid==true){
+        
+        if(isvalid==true){
+    document.getElementById("result").innerHTML="registration successful"+"name:"+username+"<br>"+"email:"+email+"<br>"+"phone:"+phone;
+
 alert("registered successfully");
 }
+}
+    )
+    
+
 </script>
 </body>
 </html>

@@ -4,5 +4,6 @@ newparagraph.appendChild(content);
 var k=document.getElementById("myDiv");
 k.appendChild(newparagraph);
 function changeText(x) {
+    console.log(x);
     x.parentNode.removeChild(x);
 }

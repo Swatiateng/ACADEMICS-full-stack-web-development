@@ -1,18 +1,18 @@
 div{
-    background-color: #624aa5;
+     background-color: rgb(181, 189, 191);
     height: 100px;
     width: 100px;
     border-radius: 10px;
-    transition: 1s;
-    transition-delay: 0.5s;
+    /* transition: 1s;transition shorthand: transition:property-name duration timing-function delay;  ex:margin-top 2s ease-in-out 0.2s; */
+    transition-delay: 0.5s;/* wait before transition starts */
     
-transition-duration: 0.5s;
-transition-timing-function:steps(4, end);
+transition-duration: 0.5s;/* time taken to complete the transition */
+/* transition-timing-function:steps(4, end); */
     /*transition shorthand: transition:property-name duration timing-function delay;  ex:margin-top 2s ease-in-out 0.2s;*/
     /* timing-function it tells about flow of the transition */
 
 }
 div:hover {
-    background-color: #81bb2aa3;
+    background-color: #520d7da3;
     border-radius: 50px;
 }
